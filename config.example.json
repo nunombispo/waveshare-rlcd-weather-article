@@ -1,0 +1,15 @@
+{
+  "wifi": {
+    "ssid": "YourNetwork",
+    "password": "YourPassword"
+  },
+  "location": {
+    "latitude": 52.0907,
+    "longitude": 5.1214,
+    "name": "Utrecht"
+  },
+  "utc_offset_hours": 2,
+  "intervals": {
+    "weather_minutes": 10
+  }
+}

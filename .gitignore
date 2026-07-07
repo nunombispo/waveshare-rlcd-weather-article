@@ -1,0 +1,17 @@
+# Blog draft (published separately on developer-service.blog)
+article.md
+
+# Local config with WiFi credentials
+config.json
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
