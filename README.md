@@ -14,7 +14,7 @@ icons.py         WiFi / battery glyphs
 weather_icons.py WMO weather bitmaps
 weather.py       Open-Meteo current conditions
 wifi.py          STA connection
-network.py       HTTP client
+http_client.py   HTTP client
 config.py        load config.json
 cache.py         offline weather cache
 clock.py         NTP + date/time labels

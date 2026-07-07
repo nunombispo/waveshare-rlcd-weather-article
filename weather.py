@@ -3,7 +3,7 @@
 import gc
 
 import cache
-import network
+import http_client
 import wmo
 
 _BASE = "https://api.open-meteo.com/v1/forecast"
@@ -42,7 +42,7 @@ class Weather:
 
     def fetch(self):
         try:
-            raw = network.get_json(self._url())
+            raw = http_client.get_json(self._url())
             self._current = self._parse(raw)
             cache.save("weather_current", self._current)
             gc.collect()

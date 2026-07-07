@@ -1,0 +1,99 @@
+{
+  "files": {
+    "battery.py": {
+      "mtime_ns": 1783428120776010700,
+      "sha256": "f90af9c3b684f9c7b8391789bd034e14a3bf5b3760b53d5a13dc545d2ff8ed7e",
+      "size": 1972
+    },
+    "boot.py": {
+      "mtime_ns": 1783428551116881800,
+      "sha256": "525f4c0b2660950d78897fb6d80abed8c428e0e6459435a5df0baea53bf427e8",
+      "size": 99
+    },
+    "cache.py": {
+      "mtime_ns": 1783429016591377000,
+      "sha256": "b7087ac144882b7aee9ded26811ef58dc6b173616edcca2c0e9104bc77c490ad",
+      "size": 1597
+    },
+    "chrome.py": {
+      "mtime_ns": 1783428120783641800,
+      "sha256": "42a725729664b195f001607c56760983f495837ecdb1b40d24ff447ad3ff3ff3",
+      "size": 3207
+    },
+    "clock.py": {
+      "mtime_ns": 1783428120785993500,
+      "sha256": "1061da99d92f0ca0da2c303ca8d00cd82815ddda6f5655023f7f1a1f071d7182",
+      "size": 984
+    },
+    "config.py": {
+      "mtime_ns": 1783428120788989400,
+      "sha256": "db838b3f380aff6f979dd58191cc3b4d095049d71843bc0e6e60205e0c8e0d10",
+      "size": 1151
+    },
+    "display.py": {
+      "mtime_ns": 1783429023344933800,
+      "sha256": "7ff49ae533a5769f77306c4734417173821ca93d4e47ee8e24601ec3ef0914c2",
+      "size": 2300
+    },
+    "home.py": {
+      "mtime_ns": 1783429014275450800,
+      "sha256": "1fba41fed3bb1ec7b213273663f6d473c45537c2bb4525d710789c70f516263a",
+      "size": 5138
+    },
+    "http_client.py": {
+      "mtime_ns": 1783428803495348800,
+      "sha256": "698e146b13e0bb91b6dddba2df7905b90a89420ca526486619b2a9fdb7d2f300",
+      "size": 1188
+    },
+    "icons.py": {
+      "mtime_ns": 1783428120796514900,
+      "sha256": "7e3325be096a862ea80fbe95c946b665a09dffd699b62a1f8544b9ba461f665f",
+      "size": 2382
+    },
+    "main.py": {
+      "mtime_ns": 1783428120798515600,
+      "sha256": "2398d3ef0f4702468edc2cef8c4dcfe8566fa46b7929364351ce936b790be853",
+      "size": 2277
+    },
+    "network.py": {
+      "mtime_ns": 1783428120800516200,
+      "sha256": "698e146b13e0bb91b6dddba2df7905b90a89420ca526486619b2a9fdb7d2f300",
+      "size": 1188
+    },
+    "pins.py": {
+      "mtime_ns": 1783428120802515000,
+      "sha256": "b05cfd439556455b06e48c94a89e58fabc1fd132e0ba45583c02d6c5bd2e04c6",
+      "size": 772
+    },
+    "st7305.py": {
+      "mtime_ns": 1783428120804971000,
+      "sha256": "79dca90d4b6ee70b44b4b733deaeb87e053fd25d0293e3a2bf9dd48746bf37b6",
+      "size": 11178
+    },
+    "text_sizes.py": {
+      "mtime_ns": 1783428120807986600,
+      "sha256": "e90d33c02e4945275c4e25ee46f35b17bca3e2deaab61c3ad2829cbd3f0195bb",
+      "size": 361
+    },
+    "weather.py": {
+      "mtime_ns": 1783428804142838900,
+      "sha256": "bde76eef40f6442101ca06e70476ea7f8f4f755781dd7bbfe76de98dbed39cbc",
+      "size": 1799
+    },
+    "weather_icons.py": {
+      "mtime_ns": 1783428120813794500,
+      "sha256": "99f2f7ba8868fb368a6271e5c14f5f306eaa41a11bd54b342dad9d75b28c5b5d",
+      "size": 21027
+    },
+    "wifi.py": {
+      "mtime_ns": 1783428120815817300,
+      "sha256": "56288c1bb6999fc486edec6ebfba8c61948301c82d2db4ca83be39ec449990b2",
+      "size": 5547
+    },
+    "wmo.py": {
+      "mtime_ns": 1783428120817816600,
+      "sha256": "88bb8c3df8735614cd0d5bee5da763e7896046b7725a82adea8cd34c5df3bddb",
+      "size": 709
+    }
+  }
+}

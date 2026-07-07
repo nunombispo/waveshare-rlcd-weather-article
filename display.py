@@ -58,6 +58,9 @@ class Display:
     def rect(self, x, y, w, h, color=1, fill=False):
         self.panel.rect(x, y, w, h, color, fill)
 
+    def circle(self, cx, cy, r, color=1, fill=False):
+        self.panel.circle(cx, cy, r, color, fill)
+
     def text(self, string, x, y, color=1, size=SIZE_SMALL):
         self.panel.text(string, x, y, color, size)
 

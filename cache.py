@@ -70,7 +70,7 @@ def age_label(name):
         return "No data"
     secs = int(time.time() - ts)
     if secs < 60:
-        return str(secs) + "s ago"
+        return str(secs) + "s"
     if secs < 3600:
-        return str(secs // 60) + "m ago"
-    return str(secs // 3600) + "h ago"
+        return str(secs // 60) + "m"
+    return str(secs // 3600) + "h"

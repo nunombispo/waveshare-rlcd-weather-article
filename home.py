@@ -16,15 +16,52 @@ def _lh(size):
     return text_px(size)
 
 
-def _format_temp(celsius, unit="C"):
+def _temp_value(celsius):
     if celsius is None:
         return "--"
     rounded = round(float(celsius))
     if abs(float(celsius) - rounded) < 0.05:
-        value = str(int(rounded))
-    else:
-        value = "{:.1f}".format(celsius)
-    return value + "\u00b0" + unit
+        return str(int(rounded))
+    return "{:.1f}".format(celsius)
+
+
+def _temp_width(disp, celsius, size):
+    value = _temp_value(celsius)
+    char_px = text_px(size)
+    if value == "--":
+        return len(value) * char_px
+    gap = max(2, char_px // 8)
+    deg = max(4, char_px // 4)
+    return len(value) * char_px + gap + deg + gap + char_px
+
+
+def _draw_temp(disp, celsius, x, y, size):
+    value = _temp_value(celsius)
+    char_px = text_px(size)
+    disp.text(value, x, y, size=size)
+    if value == "--":
+        return
+    x += len(value) * char_px
+    gap = max(2, char_px // 8)
+    x += gap
+    r = max(2, char_px // 6)
+    disp.circle(x + r, y + char_px // 4, r, fill=True)
+    x += r * 2 + gap
+    disp.text("C", x, y, size=size)
+
+
+def _col_temp(disp, celsius, col_x, col_w, y, size):
+    tw = _temp_width(disp, celsius, size)
+    x = col_x + max(0, (col_w - tw) // 2)
+    _draw_temp(disp, celsius, x, y, size)
+
+
+def _col_feels(disp, celsius, col_x, col_w, y, size):
+    prefix = "Feels "
+    tw = disp.text_width(prefix, size) + _temp_width(disp, celsius, size)
+    x = col_x + max(0, (col_w - tw) // 2)
+    disp.text(prefix, x, y, size=size)
+    _draw_temp(disp, celsius, x + disp.text_width(prefix, size), y, size)
 
 
 def _format_uv(value):
@@ -70,7 +107,7 @@ def _text_stack_height(disp, has_loc, has_humidity, has_feels, has_uv):
 def render_home(disp, state):
     """Draw the home page. *state* is a plain dict (see main.py for fields)."""
     loc = state.get("location", "")
-    temp = _format_temp(state.get("temperature"))
+    temp = state.get("temperature")
     humidity = state.get("humidity")
     feels = state.get("feels_like")
     uv = state.get("uv_index")
@@ -111,7 +148,7 @@ def render_home(disp, state):
         _col_text(disp, loc, right_x, right_w, y, disp.SIZE_MEDIUM)
         y += _lh(disp.SIZE_MEDIUM) + _LOC_GAP
 
-    _col_text(disp, temp, right_x, right_w, y, disp.SIZE_XL)
+    _col_temp(disp, temp, right_x, right_w, y, disp.SIZE_XL)
     y += _lh(disp.SIZE_XL) + _ROW_GAP
 
     if hum_str:
@@ -122,8 +159,7 @@ def render_home(disp, state):
     y += _lh(disp.SIZE_MEDIUM) + _ROW_GAP
 
     if has_feels:
-        feels_line = "Feels " + _format_temp(feels)
-        _col_text(disp, feels_line, right_x, right_w, y, disp.SIZE_MEDIUM)
+        _col_feels(disp, feels, right_x, right_w, y, disp.SIZE_MEDIUM)
         y += _lh(disp.SIZE_MEDIUM) + _ROW_GAP
 
     if has_uv:
